@@ -28,6 +28,7 @@ How I Used Olostep
 - "fetch.py" retrieves crawled website pages and their Markdown content through the Olostep API.
 - The collected content is saved in "site.json".
 - Olostep also extracts information from the restaurant's menu PDF, allowing the chatbot to answer menu and price questions.
+- "Basilico by Sara is a sample business, this is not an official project of theirs." 
 
 Project Structure
 
